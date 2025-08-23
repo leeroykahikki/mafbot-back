@@ -1,0 +1,33 @@
+{
+  "name": "mafbot-back",
+  "version": "0.0.1",
+  "description": "Mafbot API Server with Express.js",
+  "main": "server.ts",
+  "scripts": {
+    "check": "tsc --project tsconfig.json --noEmit",
+    "start": "tsc-watch --project tsconfig.json --onSuccess \"node ./dist/src/index.js\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leeroykahikki/mafbot-back.git"
+  },
+  "author": "Leeroyka",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/leeroykahikki/mafbot-back/issues"
+  },
+  "homepage": "https://github.com/leeroykahikki/mafbot-back#readme",
+  "devDependencies": {
+    "@tsconfig/node-ts": "^23.6.1",
+    "@types/dotenv": "^8.2.3",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "tsc-watch": "^7.1.1",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  },
+  "type": "module"
+}
